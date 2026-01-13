@@ -1,0 +1,114 @@
+
+
+.about-hero {
+    background: #e9eae3;
+    height: 420px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .about-title {
+    font-family: "Bangla Sangam MN", "Times New Roman", serif;
+    font-size: 140px;
+    font-weight: 700;
+    margin: 0;
+    text-align: center;
+  }
+  
+  .about-content {
+    background: #000;
+    color: #fff;
+    padding: 120px 0;
+  }
+  
+  .about-inner {
+    width: 1200px;
+    margin: 0 auto;
+  
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+  
+  .about-text h2 {
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+  
+  .about-text p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #d9d9d9;
+  }
+  
+  .about-image img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 25px;
+  }
+  
+  @media (max-width: 1200px) {
+    .about-inner {
+      width: 100%;
+      padding: 0 24px;
+      grid-template-columns: 1fr;
+    }
+  
+    .about-title {
+      font-size: 72px;
+    }
+  }
+  
+
+  .about-gallery {
+    margin-top: 80px;
+  
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+  
+  .about-frame:nth-child(1) {
+    transform: translateY(0);
+  }
+  
+  .about-frame:nth-child(2) {
+    transform: translateY(100px);   
+  }
+  
+  .about-frame:nth-child(3) {
+    transform: translateY(-40px); 
+  }
+  
+  
+  .about-frame {
+    background: #111;         
+    border-radius: 25px;
+    overflow: hidden;
+  
+    height: 260px;
+  }
+  
+  .about-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  @media (max-width: 900px) {
+    .about-gallery {
+      grid-template-columns: 1fr;
+    }
+  
+    .about-frame {
+      height: 220px;
+    }
+  }
+  

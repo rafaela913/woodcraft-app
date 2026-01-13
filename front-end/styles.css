@@ -1,0 +1,312 @@
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+}
+
+
+.site-header {
+  background-color: #e9eae3;
+  min-height: 81px;
+  padding: 10px 0;
+}
+
+.header-inner {
+  padding: 0 160px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: "Shrikhand", cursive;
+  font-size: 64px;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.nav {
+  display: flex;
+  gap: 106px;
+}
+
+.nav a {
+  font-weight: 500;
+  font-size: 16px;
+  text-decoration: none;
+  color: #000;
+  white-space: nowrap;
+}
+
+.hero {
+  background: #e9eae3;
+}
+
+.hero-inner {
+  position: relative;
+  width: 1440px;
+  height: 753px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  position: absolute;
+  left: 145px;
+  top: 100px;
+  width: 1150px;
+  margin: 0;
+
+  font-family: "Bangla Sangam MN", "Times New Roman", serif;
+  font-size: 255.69px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
+.hero-desc {
+  position: absolute;
+  left: 67px;
+  top: 423px;
+  width: 365px;
+  margin: 0;
+
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.hero-image {
+  position: absolute;
+  left: 501px;
+  top: 280px;
+  width: 503px;
+  height: 461px;
+  object-fit: cover;
+}
+
+.hero-cta {
+  position: absolute;
+  left: 67px;
+  top: 556px;
+
+  width: 181px;
+  height: 59px;
+
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 17px;
+  border-radius: 25px;
+}
+
+.hero-collection {
+  position: absolute;
+  left: 1177px;
+  top: 408px;
+
+  width: 188px;
+  height: 178px;
+
+  background: #000;
+  border-radius: 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-collection-image {
+  width: 164px;
+  height: 131px;
+
+  border-radius: 25px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.hero-collection-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-collection-text {
+  font-size: 17px;
+  color: #fff;
+}
+
+
+.collection-section {
+  background: #000;
+  padding: 10px 0;
+}
+
+.collection-inner {
+  position: relative;
+  width: 1460px;
+  height: 902px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.collection-section {
+  background: #000;
+  padding: 10px 0;
+  position: relative; 
+}
+
+.collection-marquee {
+  position: absolute;
+  left: 0;
+  top: 10px;              
+  width: 100%;            
+  height: 144px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+
+  padding: 0 40px;       
+  white-space: nowrap;
+
+  font-weight: 500;
+  font-size: 96px;
+  line-height: 1;
+  color: #fff;
+
+  pointer-events: none;  
+}
+
+.collection-marquee .spark {
+  margin-left: 18px;
+}
+
+.collection-main-image {
+  position: absolute;
+  left: 94px;
+  top: 188px;
+
+  width: 428px;
+  height: 580px;
+
+  border-radius: 25px;
+  object-fit: cover;
+  display: block;
+}
+
+
+.collection-title {
+  position: absolute;
+  left: 614px;
+  top: 188px;
+
+  width: 326px;
+  height: 96px;
+  margin: 0;
+
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 1;
+  color: #fff;
+}
+
+.collection-card {
+  position: absolute;
+  width: 208px;
+  height: 194px;
+  background: #d9d9d9;
+  border-radius: 25px;
+
+  overflow: visible;  
+}
+
+
+.collection-card img {
+  position: absolute;
+  left: 50%;
+  top: -70px;                
+  transform: translateX(-50%);
+
+  width: 210px;             
+  height: auto;
+
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+}
+
+
+.card-1 {
+  left: 626px;
+  top: 381px;
+}
+
+.card-2 {
+  left: 891px;
+  top: 381px;
+}
+
+.card-3 {
+  left: 1156px;
+  top: 381px;
+}
+
+
+.collection-btn {
+  position: absolute;
+  left: 995px;
+  top: 687px;
+
+  width: 260px;
+  height: 75px;
+
+  background: #d9d9d9;
+  border-radius: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #000;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+
+@media (max-width: 1460px) {
+  .collection-inner { width: 100%; }
+}
+
+@media (max-width: 1440px) {
+  .hero-inner { width: 100%; }
+}
+
+@media (max-width: 1200px) {
+  .header-inner { padding: 0 24px; }
+  .nav { gap: 32px; }
+}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #000;
+  color: #fff;
+  font-size: 11px;
+  line-height: 1;
+  margin-left: 6px;
+}

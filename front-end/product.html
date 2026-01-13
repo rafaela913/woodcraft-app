@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product — Woodcraft</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&family=Shrikhand&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="product.css" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">w</div>
+
+      <nav class="nav">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="favorites.html">Favorites <span class="badge" id="favBadge">0</span></a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="p-page">
+    <div class="p-wrap">
+      <a class="p-back" href="javascript:history.back()">← Back</a>
+
+      <div class="p-card">
+        <div class="p-image">
+          <img id="pImg" src="" alt="">
+        </div>
+
+        <div class="p-info">
+          <h1 id="pName" class="p-name">Product</h1>
+          <div id="pPrice" class="p-price">$0</div>
+
+          <p class="p-desc">
+            Crafted from natural wood and finished with care. Designed for modern minimal interiors.
+          </p>
+
+          <button class="p-btn" id="addFavBtn" type="button">Add to favorites</button>
+
+          <div class="p-note" id="note"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="js/product.js"></script>
+  <script type="module" src="js/badges.js"></script>
+</body>
+</html>

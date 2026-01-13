@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favorites — Woodcraft</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&family=Shrikhand&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="favorites.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">w</div>
+      <nav class="nav">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="favorites.html" aria-current="page">Favorites <span class="badge" id="favBadge">0</span></a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="f-page">
+    <div class="f-wrap">
+      <h1 class="f-title">favorites</h1>
+      <p class="f-sub">Saved pieces you can come back to anytime.</p>
+
+      <div id="favGrid" class="f-grid"></div>
+
+      <div id="favEmpty" class="f-empty" hidden>
+        <p>No favorites yet.</p>
+        <a class="f-link" href="collection.html">Browse collection →</a>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="js/favorites.js"></script>
+  <script type="module" src="js/badges.js"></script>
+</body>
+</html>

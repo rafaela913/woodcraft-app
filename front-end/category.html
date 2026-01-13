@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Category — Woodcraft</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&family=Shrikhand&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="category.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">w</div>
+      <nav class="nav">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cat-page">
+    <div class="cat-wrap">
+      <div class="cat-head">
+        <h1 class="cat-title" id="catTitle">category</h1>
+
+        <div class="cat-controls">
+          <input id="searchInput" class="cat-search" type="search" placeholder="Search products..." />
+          <select id="sortSelect" class="cat-sort">
+            <option value="name-asc">Name (A–Z)</option>
+            <option value="price-asc">Price (low to high)</option>
+            <option value="price-desc">Price (high to low)</option>
+          </select>
+        </div>
+      </div>
+
+      <section class="cat-grid" id="grid">
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="js/category.js"></script>
+</body>
+</html>
